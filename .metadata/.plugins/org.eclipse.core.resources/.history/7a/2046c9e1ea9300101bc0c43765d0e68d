@@ -1,0 +1,29 @@
+package ASSIGNMENT2;
+import java.util.Scanner;
+class Book{
+	int bookid;
+	double price;
+	int quantity;
+	static double totalamount=0;
+	Book(int bookid,double price,int quantity){
+		this.bookid=bookid;
+		this.price=price;
+		this.quantity=quantity;
+		totalamount+=calculatetotalcost();
+	}
+	public double calculatetotalcost() {
+		return price*quantity;
+	}
+	public void displayDetails() {
+		System.out.println("Book Id"+bookid);
+		System.out.println("Price"+price);
+		System.out.println("Quantity"+quantity);
+	}
+	
+	public static double gettotalamount(){
+		return totalamount;
+	}
+}
+public class Q3 {
+
+}
